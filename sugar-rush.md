@@ -26,10 +26,7 @@
 | 15. **Enchufla por abajo** | en-CHU-fla por a-BA-jo | эн-ЧУ-фла пор а-БА-хо | ehn-CHOO-flah pohr ah-BAH-hoh | руки снизу |
 | 16. **Pa'dentro** | pa-DEN-tro | па-ДЕН-тро | pah-DEHN-troh | лицом в центр круга |
 | 17. **El Dos** | el DOS | эль ДОС | el DOHS | партнёрша за спиной |
-
-## 🔎 Декабрь под следствием
-
-**Enchufla contra-mambo.** en-CHU-fla CON-tra MAM-bo, эн-ЧУ-фла КОН-тра МАМ-бо, ehn-CHOO-flah KOHN-trah MAHM-boh. Она ли звучит как «конскнтро», пока не доказано.
+| **Enchufla con mambo** | en-CHU-fla con MAM-bo | эн-ЧУ-фла кон МАМ-бо | ehn-CHOO-flah kohn MAHM-boh | вместо Dame, в руэде, до Нового года не трогать |
 
 ## 🥤 За столом
 
