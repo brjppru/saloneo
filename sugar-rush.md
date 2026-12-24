@@ -23,11 +23,11 @@
 | 12. **Guapea** | gua-PE-a | гуа-ПЕ-а | gwah-PEH-ah | базовый шаг круга |
 | 13. **Dame** | DA-me | ДА-ме | DAH-meh | меняемся партнёрами |
 | 14. **Enchufla por arriba** | en-CHU-fla por a-RRI-ba | эн-ЧУ-фла пор а-РРИ-ба | ehn-CHOO-flah pohr ah-REE-bah | руки сверху |
-| 15. **Enchufla por abajo** | en-CHU-fla por a-BA-jo | эн-ЧУ-фла пор а-БА-хо | ehn-CHOO-flah pohr ah-BAH-hoh | руки снизу, пока не учили |
+| 15. **Enchufla por abajo** | en-CHU-fla por a-BA-jo | эн-ЧУ-фла пор а-БА-хо | ehn-CHOO-flah pohr ah-BAH-hoh | руки снизу. Не трогать, это на Новый год! |
 | 16. **Pa'dentro** | pa-DEN-tro | па-ДЕН-тро | pah-DEHN-troh | лицом в центр круга |
 | 17. **El Dos** | el DOS | эль ДОС | el DOHS | партнёрша за спиной |
 | **Suzie Q** | SU-si KIU | СЬЮ-зи КЬЮ | SOO-zee KYOO | шаг, а не фигура: накрест, вбок, накрест |
-| **Enchufla con mambo** | en-CHU-fla con MAM-bo | эн-ЧУ-фла кон МАМ-бо | ehn-CHOO-flah kohn MAHM-boh | вместо Dame, в руэде, до Нового года не трогать |
+| **Enchufla con mambo** | en-CHU-fla con MAM-bo | эн-ЧУ-фла кон МАМ-бо | ehn-CHOO-flah kohn MAHM-boh | вместо Dame, в руэде. Не трогать, это на Новый год! |
 
 ## 🥤 За столом
 
